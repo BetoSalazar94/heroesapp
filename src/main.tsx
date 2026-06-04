@@ -7,5 +7,5 @@ import { HeroesApp } from './HeroesApp'
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
     <HeroesApp />
-  </StrictMode>,
+  </StrictMode>
 )
